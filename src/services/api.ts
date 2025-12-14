@@ -1,6 +1,6 @@
 import { Product, ProductFormData } from '../types/product';
 
-const API_BASE_URL = 'http://110.239.67.173:5000/api/v1';
+const API_BASE_URL = 'http://110.239.67.173:5000/';
 
 const getAuthToken = (): string | null => {
   return localStorage.getItem('authToken');
