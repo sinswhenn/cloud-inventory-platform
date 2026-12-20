@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Node.js / Frontend
+node_modules/
+dist/
+.vite/
+
+# Environment & OS
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
